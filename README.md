@@ -98,7 +98,7 @@ An academic resource-sharing platform designed to make learning materials more a
 
 - 💼 LinkedIn: [Jayita Nallamothu](https://www.linkedin.com/in/jayita-nallamothu-932293398/)
 - 💻 GitHub: [@jayitan01-glitch](https://github.com/jayitan01-glitch)
-
+- Portfolio: [jayita-portfolio](https://portfolio-two-eta-tuwm5obsu1.vercel.app/)
 ---
 
 <div align="center">
